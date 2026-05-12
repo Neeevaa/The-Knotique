@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-soft-cream: #F4ECE6;
+  --color-deep-black: #110F0E;
+  --color-rosy-pink: #E49EB4;
+  --color-warm-gold: #D29D4E;
+  --color-buttercream: #FDF1D0;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-soft-cream text-deep-black font-sans antialiased overflow-x-hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-deep-black tracking-tight;
+  }
+}
